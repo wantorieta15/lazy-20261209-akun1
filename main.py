@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""The Funniest Lazy One-Liner - Akun 1 (@walta-exchange), revisi.
+"""The Funniest Lazy One-Liner - Akun 1 (@walta-exchange).
 
-Menulis satu baris lelucon tentang kemalasan ke
-<MAKEFUN_OUTPUT_DIR>/entry.txt. Stdlib saja.
-Tulis langsung ke entry.txt (tanpa atomic rename), mode 0644.
+Writes one joke line about laziness to
+<MAKEFUN_OUTPUT_DIR>/entry.txt. Stdlib only.
+Written directly to entry.txt (no atomic rename), mode 0644.
 
-Entri: lelucon standing desk - dibeli supaya berdiri lebih banyak,
-malah diduduki sejak hari pertama; angka hiper-spesifik (Day 1,
-Day 412, 87 kilos) + reversal di klausa terakhir.
+Entry: a standing desk bought to stand more, sat on from day one;
+hyper-specific numbers (Day 1, Day 412, 87 kilos) with the
+reversal landing in the final clause. Entry is 120 characters,
+one line, inside the kit's 1-200 character gate.
 """
 
 import os
